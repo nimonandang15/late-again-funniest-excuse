@@ -1,21 +1,21 @@
 import * as fs from "node:fs";
 
-// One-line excuse for being late to work (again): the smart lock
-// updated itself overnight and now only lets out people who are
-// already on time — a perfect trap for a repeat offender, since the
-// later you are, the less the door will open. The joke lands on the
-// paradox: the lock punishes lateness by making you later, and the
-// excuse is delivered deadpan, as if a firmware update genuinely
-// decided the narrator's punctuality for them. No alarm, no traffic,
-// no dog — the premise is the house itself turning against you.
+// One-line excuse for being late to work (again): the building ran a
+// fire drill at 8:58, and the warden kept the narrator at the assembly
+// point until he had counted all 214 people twice, just in case. The
+// joke lands on the double-count: a safety drill so thorough it makes
+// everyone late, delivered deadpan, as if a second head-count were a
+// perfectly normal reason to miss the start of work. No alarm, no
+// traffic, no dog — the premise is the building's own safety routine
+// turning against the narrator.
 const text =
-  "My smart lock updated again overnight and now it only opens for people who are already on time.";
+  "My building ran a fire drill at 8:58 and the warden kept me at the assembly point until he had counted all 214 of us twice, just in case.";
 
 // Gate: one line, 1-159 characters, UTF-8, not only whitespace.
-// The line is 95 characters; all ASCII, so the file is 95 bytes.
+// The line is 137 characters; all ASCII, so the file is 137 bytes.
 // The gate counts characters, not bytes.
-if (text.length !== 95) {
-  throw new Error(`Expected the 95-character excuse, got ${text.length}`);
+if (text.length !== 137) {
+  throw new Error(`Expected the 137-character excuse, got ${text.length}`);
 }
 if (text.length < 1 || text.length > 159) {
   throw new Error(`Expected 1-159 characters, got ${text.length}`);

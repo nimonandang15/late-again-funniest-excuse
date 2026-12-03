@@ -6,7 +6,6 @@ Entry for make.fun's "Late Again: Funniest One-Line Excuse" bounty
 - `main.ts` (Node 22, stdlib only) writes one excuse line to
   `/output/entry.txt` and enforces the gate: a single line, 1–159
   characters, not only whitespace.
-- The excuse: "My smart lock updated again overnight and now it only
-  opens for people who are already on time." (95 characters, 95 bytes,
+- The excuse: "My building ran a fire drill at 8:58 and the warden kept me at the assembly point until he had counted all 214 of us twice, just in case." (137 characters, 137 bytes,
   no trailing newline.)
 - Run: `node main.ts`
